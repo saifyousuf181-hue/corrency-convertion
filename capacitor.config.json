@@ -1,0 +1,7 @@
+{
+  "appId": "com.sudopenguin14.currencyconverter",
+  "appName": "Currency Converter",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
+
